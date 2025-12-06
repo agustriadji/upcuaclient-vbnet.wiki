@@ -3,7 +3,7 @@
 # ⚙️ Operasi Aplikasi AirLM
 
 ## 📂 Daftar Isi
-- [[Dashboard](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#-dashboard)](#-dashboard)  
+- [Dashboard](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#-dashboard)(#-dashboard)  
 - [[Main Menu](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#-main-menu)](#-main-menu)  
   - [[File](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#file)](#file)  
   - [[View](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#view)](#view)  
