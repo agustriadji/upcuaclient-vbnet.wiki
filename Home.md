@@ -6,19 +6,19 @@ Selamat datang di dokumentasi resmi aplikasi **AirLM**, sistem pengujian tekanan
 
 ## 📂 Daftar Isi
 
-- [Getting Started](https://github.com/agustriadji/AirLM/wiki/Getting-Started)  
+- [Getting Started](https://github.com/agustriadji/AirLM/wiki/Getting-Started) \n
   Panduan instalasi, konfigurasi awal, dan menjalankan pengujian pertama.
 
-- [Workflow Pengujian](https://github.com/agustriadji/AirLM/wiki/Workflow-Pengujian)
+- [Workflow Pengujian](https://github.com/agustriadji/AirLM/wiki/Workflow-Pengujian) \n
   Langkah-langkah standar dalam melakukan uji tekanan ban.
 
-- [Troubleshooting](https://github.com/agustriadji/AirLM/wiki/Troubleshooting)
+- [Troubleshooting](https://github.com/agustriadji/AirLM/wiki/Troubleshooting) \n
   Solusi untuk masalah umum seperti koneksi sensor, grafik tidak muncul, dan export gagal.
 
 - [FAQ](https://github.com/agustriadji/AirLM/wiki/FAQ)
   Jawaban atas pertanyaan yang sering ditanyakan oleh operator dan teknisi.
 
-- [Kontak & Support](https://github.com/agustriadji/AirLM/wiki/Kontak-&-Support)
+- [Kontak & Support](https://github.com/agustriadji/AirLM/wiki/Kontak-&-Support) \n
   Informasi pengembang, email support, dan cara melaporkan bug ke GitHub Issues.
 
 ---
