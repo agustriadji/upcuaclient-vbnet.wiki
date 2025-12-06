@@ -3,20 +3,20 @@
 # ⚙️ Operasi Aplikasi AirLM
 
 ## 📂 Daftar Isi
-- [Dashboard](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#-dashboard)(#-dashboard)  
-- [[Main Menu](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#-main-menu)](#-main-menu)  
-  - [[File](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#file)](#file)  
-  - [[View](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#view)](#view)  
-  - [[Tools](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#tools)](#tools)
-  - [[Help](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#help)](#help) 
-- [[Config Manager](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#-config-manager)](#-config-manager)  
-- [[Add New Sensor](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#-add-new-sensor)](#-add-new-sensor)
-- [[Create Recording](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#-create-recording)](#-add-new-record)  
-- [[Detail Record](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#-detail-record)](#-detail-record)  
-- [[Log System](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#-log-system)](#-log-system)  
-  - [[Debug](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#debug)](#debug)  
-  - [[Warning](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#warning)](#warning)  
-- [[Catatan](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#-catatan)](#-catatan)
+- [Dashboard](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#-dashboard)
+- [Main Menu](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#-main-menu)
+  - [File](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#file)
+  - [View](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#view)
+  - [Tools](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#tools)
+  - [Help](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#help)
+- [Config Manager](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#-config-manager)
+- [Add New Sensor](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#-add-new-sensor)
+- [Create Recording](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#-create-recording)
+- [Detail Record](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#-detail-record)
+- [Log System](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#-log-system)
+  - [Debug](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#debug)
+  - [Warning](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#warning)
+- [Catatan](https://github.com/agustriadji/upcuaclient-vbnet/wiki/_new#-catatan)
 
 ---
 
