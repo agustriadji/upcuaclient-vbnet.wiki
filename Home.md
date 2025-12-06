@@ -22,11 +22,3 @@ Selamat datang di dokumentasi resmi aplikasi **AirLM**, sistem pengujian tekanan
   Informasi pengembang, email support, dan cara melaporkan bug ke GitHub Issues.
 
 ---
-
-## 👨‍💻 Pengembang
-
-- **Dev:** Agustriadji  
-- **Email:** [[agus.triadji@gmail.com](mailto:agus.triadji@gmail.com)](mailto:agus.triadji@gmail.com)  
-- **GitHub:** [[github.com/agustriadji](https://github.com/agustriadji)](https://github.com/agustriadji)
-
----
